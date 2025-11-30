@@ -1,4 +1,6 @@
-# TrueNAS Setup Guide & My NAS Build  
+# TrueNAS Setup Guide & Our NAS Build
+
+Team: bye (Biniam Hailu, Yonatan Bayeh, Eldar Uulu)
 
 Based on video: "How I Configure TrueNAS (Complete Setup Guide)"
 
